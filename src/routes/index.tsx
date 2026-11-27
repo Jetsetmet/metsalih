@@ -18,7 +18,7 @@ import silverDress from "@/assets/media/silver-dress.jpg.asset.json";
 import voiceClub from "@/assets/media/voice-club.mp3.asset.json";
 import voiceCommercial from "@/assets/media/voice-commercial.mp3.asset.json";
 import stuntResume from "@/assets/media/stunt-resume.pdf.asset.json";
-import icResume from "@/assets/media/ic-resume.pdf.asset.json";
+import icResume from "@/assets/media/intimacy-resume.pdf.asset.json";
 import jetsetmetLogo from "@/assets/jetsetmet-logo.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
@@ -210,7 +210,7 @@ function Index() {
                 href={icResume.url}
                 target="_blank"
                 rel="noreferrer"
-                download="Met_Salih_IC_Resume.pdf"
+                download="Met_Salih_Intimacy_Resume.pdf"
                 className="inline-flex items-center gap-2 rounded-full border border-gold bg-card px-5 py-2.5 text-sm font-semibold text-gold transition-colors hover:bg-gold hover:text-gold-foreground"
               >
                 ↓ Intimacy Coordinator Resume (PDF)
@@ -290,7 +290,7 @@ function Index() {
               href={icResume.url}
               target="_blank"
               rel="noreferrer"
-              download="Met_Salih_IC_Resume.pdf"
+              download="Met_Salih_Intimacy_Resume.pdf"
               className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground shadow-[var(--shadow-elegant)] transition-transform hover:-translate-y-0.5"
             >
               ↓ Intimacy Coordinator Resume (PDF)
